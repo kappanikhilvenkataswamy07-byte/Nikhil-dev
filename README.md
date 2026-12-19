@@ -7,7 +7,7 @@ I'm a beginner developer passionate about Artificial Intelligence, Python, and b
 I'm currently learning programming and improving my development skills through practical projects.
 
 ### 🚀 Currently Working On
-- ORVYN AI – My personal AI assistant project.
+
 - Python programming and backend development.
 - Exploring Artificial Intelligence and Machine Learning.
 
